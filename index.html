@@ -2,9 +2,9 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <meta name="description" content="Context-Aware Robust Safety Filtering for Quadruped Navigation under Execution Uncertainty">
+  <meta name="description" content="Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping with Hardware-in-the-Loop Validation">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Context-Aware Robust Safety Filtering for Quadruped Navigation under Execution Uncertainty</title>
+  <title>Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping with Hardware-in-the-Loop Validation</title>
 
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
         rel="stylesheet">
@@ -19,14 +19,14 @@
   <script src="./static/js/bulma-carousel.min.js"></script>
   <script src="./static/js/bulma-slider.min.js"></script>
   <script src="./static/js/index.js"></script>
-  <meta property="og:site_name" content="Context-Aware Robust Safety Filtering for Quadruped Navigation under Execution Uncertainty" />
-  <meta property="og:title" content="Context-Aware Robust Safety Filtering for Quadruped Navigation under Execution Uncertainty" />
+  <meta property="og:site_name" content="Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping with Hardware-in-the-Loop Validation" />
+  <meta property="og:title" content="Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping with Hardware-in-the-Loop Validation" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="720" />
 
   <meta property="article:publisher" content="" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Context-Aware Robust Safety Filtering for Quadruped Navigation under Execution Uncertainty" />
+  <meta name="twitter:title" content="Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping with Hardware-in-the-Loop Validation" />
 </head>
 
 
@@ -38,15 +38,20 @@
       <div class="container">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title"> Context-Aware Robust Safety Filtering for Quadruped Navigation <br> under Execution Uncertainty </h1>
+            <h1 class="title is-1 publication-title"> Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping <br> with Hardware-in-the-Loop Validation </h1>
             <div class="is-size-4 publication-authors">
               <span class="author-block">
                 Haozhe Xu*&nbsp;&nbsp;
-                Cheng Cheng*&nbsp;&nbsp;
+                Yifei Zhao*&nbsp;&nbsp;
+                Wenhao Feng&nbsp;&nbsp;
+                Zhipeng Wang&nbsp;&nbsp;
+                Hongrui Sang&nbsp;&nbsp;
+                <br>Cheng Cheng&nbsp;&nbsp;
                 Xiuxian Li&nbsp;&nbsp;
+                Zhen Yin&nbsp;&nbsp;
                 Bin He&nbsp;&nbsp;
                 <br>*equal contributions
-                <br>Corresponding Author: <a href="https://scholar.google.com/citations?user=dQSGQSAAAAAJ&hl=zh-CN&oi=ao" target="_blank">Xiuxian Li</a> (xli@tongji.edu.cn)
+                <br>Corresponding Authors: <a href="https://scholar.google.com/citations?user=6newvTMAAAAJ&hl=zh-CN&oi=ao" target="_blank">Hongrui Sang</a> (hrsang@shmtu.edu.cn) and <a href="https://scholar.google.com/citations?user=w4KKwMQAAAAJ&hl=zh-CN" target="_blank">Cheng Cheng</a> (fengyingcc@tongji.edu.cn)
               </span>
             </div>
    
@@ -133,23 +138,8 @@
     </div>
   </section>
   
-<!--
-<section class="section">
-  <div class="container">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-two-thirds">
-        <h2 class="title is-2">Overview</h2>
-            <div class="column is-full-width is-centered has-text-centered">
-              <video width="800" height="450" controls>
-               <source src="./resources/overview.mp4" type="video/mp4">
-               Your browser does not support the video tag.
-              </video>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
--->
+
+
 
 <!-- Abstract -->
 <section class="section">
@@ -158,7 +148,7 @@
       <div class="column is-two-thirds">
         <h2 class="title is-2" id="abstract">Abstract</h2>
         <p class="content is-size-5" style="text-align: justify;">
-          In hierarchical quadruped navigation, high-level body-twist commands are tracked imperfectly by the low-level locomotion controller, especially on rough or slippery terrain, making nominal-command-level safety certificates unreliable.We propose a context-aware robust safety filter that explicitly accounts for this execution mismatch. A terrain-context descriptor and a tracking-residual descriptor are combined to construct an online anisotropic uncertainty set that bounds the execution mismatch between commanded and realized body twist.Using this set, we derive a robust barrier-tightening condition and formulate a minimally invasive quadratic-program shield.We establish one-step forward safety under calibrated uncertainty bounds, monotone safe-set contraction, and robustness to calibration conservatism. Simulations in Isaac Gym across mixed terrains and hardware experiments on a Unitree A1 show near-zero collision rates with substantially reduced intervention relative to fixed and isotropic baselines, and zero-collision realworld traversal using simulation-calibrated coefficients.
+          Locomotion under reduced gravity is commonly realized through jumping, yet continuous pronking in lunar gravity remains challenging due to prolonged flight phases and sparse ground contact. The extended aerial duration increases landing impact sensitivity and makes stable attitude regulation over rough planetary terrain difficult. Existing approaches primarily address single jumps on flat surfaces and lack both continuous-terrain solutions and realistic hardware validation. This work presents a Dual-Horizon Hybrid Internal Model for continuous quadrupedal jumping under lunar gravity using proprioceptive sensing only. Two temporal encoders capture complementary time scales: a short-horizon branch models rapid vertical dynamics with explicit vertical velocity estimation, while a long-horizon branch models horizontal motion trends and center-of-mass height evolution across the jump cycle. The fused representation enables stable and continuous jumping under extended aerial phases characteristic of lunar gravity. To provide hardware-in-the-loop validation, we develop the MATRIX (Mixed-reality Adaptive Testbed for Robotic Integrated eXploration) platform, a digital-twin-driven system that offloads gravity through a pulley-counterweight mechanism and maps Unreal Engine lunar terrain to a motion platform and treadmill in real time. Using MATRIX, we demonstrate continuous jumping of a quadruped robot under lunar-gravity emulation across cratered lunar-like terrain.
         </p>
       </div>
     </div>
@@ -167,119 +157,20 @@
 
 
 
-<h2 class="title is-2" style="text-align: center;">Simulation Validation (Top view and Side view)</h2>
+
+
+<h2 class="title is-2" style="text-align: center;">Experimental Validation</h2>
 <section class="section">
   <div class="container">
     <div class="columns is-centered">
       <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/simtop.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    <!--<div class="columns is-centered">-->
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/simside.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
+        <video controls autoplay loop muted playsinline src="./resources/experiments.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
       </div>
     </div>
   </div>
 </section>
 
 
-<h2 class="title is-2" style="text-align: center;">Randomized Terrain and Navigation Target Generation in Simulation</h2>
-<section class="section">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/sim01.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/sim02.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-    <div class="columns is-centered">
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/sim03.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/sim04.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<h2 class="title is-2" style="text-align: center;">Real-World Validation</h2>
-<section class="section">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/realworld.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!--
-<h2 class="title is-2" style="text-align: center;">UAV-Quadruped Docking in Gazebo</h2>
-<section class="section">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/stair_docking_sim.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/slope_docking_sim.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-  </div>
-</section>
-
-<h2 class="title is-2" style="text-align: center;">Ablation Study in Simulation</h2>
-<section class="section">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/stair_sim_ablation.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-    <div class="columns is-centered">
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/slope_sim_ablation.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-  </div>
-</section>
-
-<h2 class="title is-2" style="text-align: center;">Real-World Experiments</h2>
-<section class="section">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/slope_real.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-    <div class="columns is-centered">-
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/roughslope_real.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-    <div class="columns is-centered">-
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/stair_real.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-  </div>
-</section>
-
-<h2 class="title is-2" style="text-align: center;">Ablation Study in Real-World</h2>
-<section class="section">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-full-width is-centered has-text-centered">
-        <video controls autoplay loop muted playsinline src="./resources/real_ablation.mp4" poster="./resources/loading-icon.gif" style="border: 1px solid #bbb; border-radius: 10px; margin: 1.0%;"></video>
-      </div>
-    </div>
-  </div>
-</section>
--->
 
 
 </body>

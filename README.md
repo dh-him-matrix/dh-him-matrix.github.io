@@ -1,2 +1,2 @@
-# CA-SafeFilter.github.io
-Project page for the paper “Context-Aware Robust Safety Filtering for Quadruped Navigation under Execution Uncertainty”
+# dh-him-matrix.github.io
+Project page for the paper “Dual-Horizon Hybrid Internal Model for Low-Gravity Quadrupedal Jumping with Hardware-in-the-Loop Validation”
